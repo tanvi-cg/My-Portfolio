@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+    <H1>TANVI CHOUDHARY<H1>
+        <ul class="links">
+            <li><a href="#About-page">About</a></li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+     </div>
+     <div>
+        <h1>Welcome to my portfolio</h1>
+        <p>Hi I am a Web Developement student, this is my personal portfolio website.</p>
+     </div>
+     <div id="About-page">
+        <h1>About Me</h1>
+        <img style="height: 150px;" class="image" src="img.jpg" alt="Image"></img>
+        <p>Hi I am a student at KR Managlama University pursuing BTech CSE in DS.</p>
+     </div>
+     <div class="projectHead">
+        <h1>My Projects</h1>
+        <ul class="ProjectLists">
+            <li><b>Project website:</b>A Personal Webpage to showcase your bio, skills and contact details</li>
+        </ul>
+     </div>
+     <div class="Table">
+        <table>
+    <thead>
+      <tr>
+        <th>Skills</th>
+        <th>Level</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>HTML</td>
+        <td>Beginner</td>
+      </tr>
+      <tr>
+        <td>CSS</td>
+        <td>Beginner</td>
+      </tr>
+      <tr>
+        <td>JS</td>
+        <td>Beginner</td>
+      </tr>
+    </tbody>
+  </table>
+     </div>
+     <div class="ContactPage">
+        <form action=" ">
+        <label for="First Name">First name:</label>
+        <input type="text" name="fname" placeholder="First name">
+        <br>
+        <br>
+        <label for="Email">Email:</label>
+        <input type="text" name="email" placeholder="Enter your Email">
+        <br>
+        <br>
+        <label for="Message">Message:</label>
+        <input type="text" name="message" placeholder="Enter your message">
+        <br>
+        <br>
+        <input type="submit" value="Submit">
+    </form>
+     </div>
+</body>
+</html>
